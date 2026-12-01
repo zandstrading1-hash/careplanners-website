@@ -2,7 +2,8 @@
   "use strict";
 
   var CONTACT_EMAIL = "consult@careplannersmi.com";
-  var CONTACT_PHONE = "586.310.3200";
+  var CONTACT_PHONE = "(586) 310-3200";
+  var CONTACT_HOURS = "Monday through Friday, 9 a.m. to 6 p.m.";
   var CONTACT_TEL = "tel:+15863103200";
   var DESKTOP = window.matchMedia("(min-width: 1080px)");
 
@@ -182,7 +183,7 @@
     showStatus("success", "Almost done!",
       "Your email app should open with your request filled in. Just press <em>Send</em>. " +
       "If it didn&rsquo;t open, email us at <a href=\"mailto:" + CONTACT_EMAIL + "\">" + CONTACT_EMAIL +
-      "</a> or call <a href=\"" + CONTACT_TEL + "\">" + CONTACT_PHONE + "</a>, any time.");
+      "</a> or call <a href=\"" + CONTACT_TEL + "\">" + CONTACT_PHONE + "</a>, " + CONTACT_HOURS);
   }
 
   form.addEventListener("submit", function (e) {
@@ -215,13 +216,13 @@
         if (!res.ok) throw new Error("HTTP " + res.status);
         form.reset();
         showStatus("success", "Thank you! Your request was sent.",
-          "A member of our team will reach out soon. Need us sooner? Call <a href=\"" + CONTACT_TEL + "\">" +
-          CONTACT_PHONE + "</a>. We&rsquo;re open 24/7.");
+          "A member of our team will reach out during business hours. Need us sooner? Call <a href=\"" + CONTACT_TEL + "\">" +
+          CONTACT_PHONE + "</a>, " + CONTACT_HOURS);
       })
       .catch(function () {
         showStatus("error", "Sorry, your request didn&rsquo;t go through.",
           "Please call us at <a href=\"" + CONTACT_TEL + "\">" + CONTACT_PHONE + "</a> or email <a href=\"mailto:" +
-          CONTACT_EMAIL + "\">" + CONTACT_EMAIL + "</a>. We&rsquo;re open 24/7.");
+          CONTACT_EMAIL + "\">" + CONTACT_EMAIL + "</a>. Our office is open " + CONTACT_HOURS);
       })
       .then(function () {
         submitBtn.disabled = false;

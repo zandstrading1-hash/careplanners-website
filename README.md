@@ -52,10 +52,26 @@ If a submission fails, the visitor sees an error message with the phone number a
 
 ## Editing content
 
-Each page is a standalone `index.html`. The header and footer are repeated on every page, so to change the phone number, email, or an address, use find-and-replace across all `.html` files. The JSON-LD business info in the `<head>` of `/index.html` and `/contact/index.html` also contains them.
+Each page is a standalone `index.html`. The header and footer are repeated on every page, so to change the phone number, email, address, or office hours (Monday to Friday, 9 a.m. to 6 p.m., closed weekends), use find-and-replace across all `.html` files and `assets/js/site.js`. The JSON-LD business info in the `<head>` of `/index.html` and `/contact/index.html` also contains them.
 
-Styles are in `assets/css/site.css`. Brand colors come from the logo: navy `#365671` and seafoam `#98d3d1`.
+Styles are in `assets/css/site.css`. Brand colors come from the logo: navy `#365671` and seafoam `#98d3d1`. Fonts are Source Serif 4 (headings) and Source Sans 3 (text) from Google Fonts.
 
 ## Images
 
-All photos and the logo come from the old CarePlanners site, resized and optimized: the team photo, team headshot collage, Steven B.'s photo, and an event photo. Team members on the About page show initials until individual headshots are supplied. See `CONTENT-NEEDED.md`.
+The logo comes from the old CarePlanners site. All photos in `assets/img/photos/` are free stock photos from Unsplash, used under the Unsplash License (free for commercial use, no attribution required). They are placeholders until CarePlanners supplies its own photos. Each photo has `-lg.webp`, `-sm.webp`, and `-sm.jpg` versions; to swap one, replace all three files with the same names.
+
+| File | Unsplash photo ID | Used on |
+| --- | --- | --- |
+| `hero` | photo-1575267685965-20e1354939e7 | Home hero |
+| `residence` | photo-1612087509947-550775160771 | Home card, Senior Housing banner |
+| `advisor-meeting` | photo-1551836022-4c4c79ecde51 | Home card, Business Consulting banner |
+| `team-meeting` | photo-1622675363311-3e1904dc1885 | Home card, Community Resource |
+| `consultation` | photo-1631217875019-8cb2649c3478 | Home "What to expect" |
+| `camera` | photo-1594394489098-74ac04c0fc2e | Home Peek Series, Peek Series banner |
+| `garden-walk` | photo-1559234938-b60fff04894d | Senior Housing |
+| `community` | photo-1764173039543-f9f197744e1b | About banner |
+| `roses` | photo-1761839257513-a921710a4291 | About |
+| `hug-denim` | photo-1646663133945-db03f563076a | Reviews banner |
+| `couple-sofa` | photo-1758691031787-90867cb6fb2c | FAQ banner |
+| `porch` | photo-1625602812206-5ec545ca1231 | Resources banner |
+| `phone` | photo-1758876022836-70b89d3e6944 | Contact banner |
