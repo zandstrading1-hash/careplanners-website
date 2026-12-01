@@ -64,7 +64,7 @@ The logo comes from the old CarePlanners site. All photos in `assets/img/photos/
 
 | File | Unsplash photo ID | Used on |
 | --- | --- | --- |
-| `hero-woman` | photo-1781002219185-a4439c7a2a20 | Home hero |
+| `hero-couple` | photo-1739932907333-e518dc4fb674 | Home hero |
 | `hero-family` | photo-1741651366517-cf81c7de3868 | Home and About collages |
 | `residence` | photo-1612087509947-550775160771 | Home tile, Senior Housing banner |
 | `advisor-meeting` | photo-1551836022-4c4c79ecde51 | Home tile, Business Consulting banner |
