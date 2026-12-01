@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 <title>Senior Housing Services | CarePlanners</title>
 <meta name="description" content="Free senior placement help for families in Shelby Township, MI. CarePlanners meets with you, matches communities to your needs and budget, tours with you, and helps you choose.">
 <link rel="canonical" href="https://www.careplannersmi.com/senior-housing/">
@@ -13,31 +14,19 @@
 <meta property="og:url" content="https://www.careplannersmi.com/senior-housing/">
 <meta property="og:image" content="https://www.careplannersmi.com/assets/img/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1a2b3b">
+<meta name="theme-color" content="#14222f">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
-<body>
+<body class="has-hero">
 <a class="skip-link" href="#main">Skip to main content</a>
-<div class="topbar">
-  <div class="container">
-    <div class="tb-group">
-      <span class="tb-item"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#clock"/></svg>Mon&ndash;Fri, 9 a.m.&ndash;6 p.m.</span>
-      <span class="tb-item tb-hide-sm"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#pin"/></svg>Shelby Township, MI</span>
-    </div>
-    <div class="tb-group">
-      <a class="tb-item tb-hide-sm" href="mailto:consult@careplannersmi.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#mail"/></svg>Consult@CarePlannersMi.com</a>
-      <a class="tb-item" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>(586) 310-3200</a>
-    </div>
-  </div>
-</div>
 <header class="site-header">
-  <div class="container">
-    <a class="brand" href="../"><img src="../assets/img/logo.png" alt="CarePlanners home" width="300" height="141"></a>
+  <div class="container header-inner">
+    <a class="brand" href="../" aria-label="CarePlanners home"><img class="logo-dark" src="../assets/img/logo.png" alt="CarePlanners" width="300" height="141"><img class="logo-light" src="../assets/img/logo-white.png" alt="" width="300" height="141"></a>
     <button class="nav-toggle" type="button" aria-label="Main menu" aria-expanded="false" aria-controls="site-nav"><svg class="icon icon-open" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#menu"/></svg><svg class="icon icon-close" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#x"/></svg><span class="label">Menu</span></button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
@@ -56,13 +45,16 @@
         <li><a href="../resources/">Resources</a></li>
         <li><a href="../contact/">Contact</a></li>
       </ul>
-      <div class="nav-cta"><a class="btn btn-primary" href="../contact/">Free Consultation</a></div>
+      <div class="nav-cta">
+        <a class="header-phone" href="tel:+15863103200"><strong>(586) 310-3200</strong><span>Mon&ndash;Fri, 9 a.m.&ndash;6 p.m.</span></a>
+        <a class="btn btn-sea" href="../contact/">Free Consultation</a>
+      </div>
     </nav>
   </div>
 </header>
 <main id="main">
 <section class="page-banner">
-  <picture><source type="image/webp" srcset="../assets/img/photos/residence-sm.webp 800w, ../assets/img/photos/residence-lg.webp 1600w" sizes="100vw"><img src="../assets/img/photos/residence-sm.jpg" alt="A senior living residence with a covered front porch" width="1600" height="1243" fetchpriority="high"></picture>
+  <picture><source type="image/webp" srcset="../assets/img/photos/residence-sm.webp 800w, ../assets/img/photos/residence-lg.webp 1600w, ../assets/img/photos/residence-xl.webp 2200w" sizes="100vw"><img src="../assets/img/photos/residence-sm.jpg" alt="A senior living residence with a covered front porch" width="1600" height="1243" fetchpriority="high"></picture>
   <div class="container">
     <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="../">Home</a></li><li aria-current="page">Services</li><li aria-current="page">Senior Housing Services</li></ol></nav>
     <h1>Senior Housing Services</h1>
@@ -70,61 +62,114 @@
   </div>
 </section>
 
-<section class="section section-white">
+<section class="section">
   <div class="container split">
-    <div class="split-img tall"><picture><source type="image/webp" srcset="../assets/img/photos/garden-walk-sm.webp 600w, ../assets/img/photos/garden-walk-lg.webp 1000w" sizes="(min-width: 900px) 50vw, 100vw"><img src="../assets/img/photos/garden-walk-sm.jpg" alt="An older couple walking together down a shaded garden path" width="1000" height="1500" loading="lazy" decoding="async"></picture></div>
-    <div>
-      <h2>With you through the entire search</h2>
+    <div class="collage reveal">
+      <div class="main"><picture><source type="image/webp" srcset="../assets/img/photos/consultation-sm.webp 800w, ../assets/img/photos/consultation-lg.webp 1600w, ../assets/img/photos/consultation-xl.webp 2200w" sizes="(min-width: 960px) 50vw, 100vw"><img src="../assets/img/photos/consultation-sm.jpg" alt="An advisor going over options on a tablet with an older couple" width="1600" height="1235" loading="lazy" decoding="async"></picture></div>
+      <div class="inset"><picture><source type="image/webp" srcset="../assets/img/photos/garden-walk-sm.webp 600w, ../assets/img/photos/garden-walk-lg.webp 1000w" sizes="(min-width: 960px) 25vw, 50vw"><img src="../assets/img/photos/garden-walk-sm.jpg" alt="An older couple walking together down a shaded garden path" width="1000" height="1500" style="object-position:50% 60%" loading="lazy" decoding="async"></picture></div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <span class="kicker">How we help</span>
+      <h2>With you through the entire search.</h2>
       <p>CarePlanners is a placement company that will help you through your entire process of searching for a home for your loved one. We help you narrow down locations and find care communities that meet your health and safety concerns.</p>
-      <ul class="check-list">
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg><span>We meet with you to assess your loved one&rsquo;s needs.</span></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg><span>We match communities to care needs, lifestyle, location, and budget.</span></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg><span>We tour with your family.</span></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg><span>Last but not least, we help you select the best option for your loved one.</span></li>
-      </ul>
+      <ul class="check-list"><li><span class="tick"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg></span><span>We meet with you to assess your loved one&rsquo;s needs.</span></li><li><span class="tick"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg></span><span>We match communities to care needs, lifestyle, location, and budget.</span></li><li><span class="tick"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg></span><span>We tour with your family.</span></li><li><span class="tick"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg></span><span>Last but not least, we help you select the best option for your loved one.</span></li></ul>
       <p><strong>Our services are free for families.</strong></p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="../contact/">Schedule a Free Consultation</a>
-        <a class="btn btn-secondary" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>(586) 310-3200</a>
+        <a class="btn btn-primary" href="../contact/">Schedule a Free Consultation <svg class="icon icon-arrow" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#arrow-right"/></svg></a>
+        <a class="btn btn-outline" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>(586) 310-3200</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section section-sand" id="what-to-expect">
+<section class="section section-sand" id="living-options">
   <div class="container">
-    <div class="section-head">
-      <h2>What to expect</h2>
-      <p>From the first conversation to the day you choose a home.</p>
+    <div class="section-head center reveal">
+      <span class="kicker">Senior living options</span>
+      <h2>Explore your options</h2>
+      <p>Not sure what kind of care your loved one needs? Here&rsquo;s a quick look at common choices. We&rsquo;ll help you figure out which one fits.</p>
     </div>
-    <div class="cols-3">
-      <div><span class="label">Step 1</span><h3>Consultation</h3><p>A fairly thorough process: we meet with your family to understand your loved one&rsquo;s care needs, budget, and preferences for an ideal place to live.</p></div>
-      <div><span class="label">Step 2</span><h3>Tours</h3><p>We help you narrow down your search by providing the top communities that best match your needs, wants, and budget. We accompany you on each tour, then talk through what you liked about each community and what you didn&rsquo;t.</p></div>
-      <div><span class="label">Step 3</span><h3>Placement</h3><p>Once you&rsquo;ve seen your options, we help you select the best home for your loved one.</p></div>
+    <div class="options reveal" data-tabs>
+      <div class="options-tabs" role="tablist" aria-label="Senior living options">
+      <button type="button" role="tab" id="tab-independent" aria-controls="panel-independent" aria-selected="true">Independent Living</button>
+      <button type="button" role="tab" id="tab-assisted" aria-controls="panel-assisted" aria-selected="false" tabindex="-1">Assisted Living</button>
+      <button type="button" role="tab" id="tab-memory" aria-controls="panel-memory" aria-selected="false" tabindex="-1">Memory Care</button>
+      <button type="button" role="tab" id="tab-afc" aria-controls="panel-afc" aria-selected="false" tabindex="-1">Adult Foster Care</button>
+      </div>
+    <div class="option-panel" role="tabpanel" id="panel-independent" aria-labelledby="tab-independent" tabindex="0">
+      <div class="option-img"><picture><source type="image/webp" srcset="../assets/img/photos/independent-sm.webp 800w, ../assets/img/photos/independent-lg.webp 1600w, ../assets/img/photos/independent-xl.webp 2400w" sizes="(min-width: 960px) 50vw, 100vw"><img src="../assets/img/photos/independent-sm.jpg" alt="An older woman preparing fresh vegetables in her bright kitchen" width="1600" height="1067" loading="lazy" decoding="async"></picture></div>
+      <div class="option-text">
+        <h3>Independent Living</h3>
+        <p>For active older adults who want a maintenance-free lifestyle, with neighbors, activities, and amenities close by, and little or no help needed with daily care.</p>
+        <p class="option-fit"><strong>Often a good fit when:</strong> Your loved one is doing well on their own but wants less upkeep and more social connection.</p>
+      </div>
     </div>
+    <div class="option-panel" role="tabpanel" id="panel-assisted" aria-labelledby="tab-assisted" tabindex="0">
+      <div class="option-img"><picture><source type="image/webp" srcset="../assets/img/photos/assisted-sm.webp 800w, ../assets/img/photos/assisted-lg.webp 1600w, ../assets/img/photos/assisted-xl.webp 2400w" sizes="(min-width: 960px) 50vw, 100vw"><img src="../assets/img/photos/assisted-sm.jpg" alt="A caregiver holding hands with a smiling older woman in a comfortable lounge" width="1600" height="1067" loading="lazy" decoding="async"></picture></div>
+      <div class="option-text">
+        <h3>Assisted Living</h3>
+        <p>A residential community with help for daily activities like bathing, dressing, and medication reminders, along with meals, housekeeping, and staff on site.</p>
+        <p class="option-fit"><strong>Often a good fit when:</strong> Everyday tasks have become harder to manage safely alone.</p>
+      </div>
+    </div>
+    <div class="option-panel" role="tabpanel" id="panel-memory" aria-labelledby="tab-memory" tabindex="0">
+      <div class="option-img"><picture><source type="image/webp" srcset="../assets/img/photos/hands-sm.webp 800w, ../assets/img/photos/hands-lg.webp 1600w, ../assets/img/photos/hands-xl.webp 2400w" sizes="(min-width: 960px) 50vw, 100vw"><img src="../assets/img/photos/hands-sm.jpg" alt="An older person&rsquo;s hands resting gently together" width="1600" height="1200" loading="lazy" decoding="async"></picture></div>
+      <div class="option-text">
+        <h3>Memory Care</h3>
+        <p>Specialized care in a secure setting for people living with Alzheimer&rsquo;s disease or other forms of dementia, with staff trained to support memory loss.</p>
+        <p class="option-fit"><strong>Often a good fit when:</strong> Memory changes are affecting your loved one&rsquo;s safety or daily routine.</p>
+      </div>
+    </div>
+    <div class="option-panel" role="tabpanel" id="panel-afc" aria-labelledby="tab-afc" tabindex="0">
+      <div class="option-img"><picture><source type="image/webp" srcset="../assets/img/photos/porch-sm.webp 800w, ../assets/img/photos/porch-lg.webp 1600w, ../assets/img/photos/porch-xl.webp 2200w" sizes="(min-width: 960px) 50vw, 100vw"><img src="../assets/img/photos/porch-sm.jpg" alt="A white house with a welcoming front porch" width="1600" height="1067" loading="lazy" decoding="async"></picture></div>
+      <div class="option-text">
+        <h3>Adult Foster Care</h3>
+        <p>Smaller, licensed homes that provide personal care and supervision in a home-like setting. In Michigan, these are known as adult foster care (AFC) homes.</p>
+        <p class="option-fit"><strong>Often a good fit when:</strong> Your loved one would feel more comfortable in a smaller, quieter home.</p>
+      </div>
+    </div>
+    </div>
+    <div class="center btn-row"><a class="btn btn-primary" href="../contact/">Talk it through with an advisor <svg class="icon icon-arrow" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#arrow-right"/></svg></a></div>
   </div>
 </section>
 
-<section class="section section-white">
+<section class="section section-white" id="what-to-expect">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">What to expect</span>
+      <h2>From the first conversation to the day you choose a home.</h2>
+    </div>
+    <ol class="timeline">
+      <li class="reveal"><h3>Consultation</h3><p>A fairly thorough process: we meet with your family to understand your loved one&rsquo;s care needs, budget, and preferences for an ideal place to live.</p></li>
+      <li class="reveal reveal-delay-1"><h3>Tours</h3><p>We help you narrow down your search to the top communities that best match your needs, wants, and budget. We accompany you on each tour, then talk through what you liked about each community and what you didn&rsquo;t.</p></li>
+      <li class="reveal reveal-delay-2"><h3>Placement</h3><p>Once you&rsquo;ve seen your options, we help you select the best home for your loved one.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
   <div class="container narrow">
-    <h2>Common questions</h2>
-    <div class="faq">
+    <div class="section-head reveal"><h2>Common questions</h2></div>
+    <div class="faq reveal">
       <details><summary>How much does it cost to have CarePlanners help? <svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#plus"/></svg></summary><div class="answer"><p>Nothing. Our services are free for families to utilize.</p></div></details>
       <details><summary>How many tours will you attend with us? <svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#plus"/></svg></summary><div class="answer"><p>As many as you would like us to, until you find a home that fits your loved one&rsquo;s needs, location, and budget.</p></div></details>
     </div>
-    <p style="margin-top:1.5rem"><a class="more" href="../faq/">See all frequently asked questions</a></p>
+    <p style="margin-top:1.75rem"><a class="link-arrow" href="../faq/">See all frequently asked questions <svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#arrow-right"/></svg></a></p>
   </div>
 </section>
 
-<section class="cta-band">
-  <div class="container">
-    <div>
-      <h2>Let&rsquo;s talk about what&rsquo;s next for your family.</h2>
-      <p>Call us at (586) 310-3200, Monday through Friday, 9 a.m. to 6 p.m., or request a free consultation online.</p>
-    </div>
+<section class="cta-split">
+  <div class="cta-img"><picture><source type="image/webp" srcset="../assets/img/photos/vineyard-bench-sm.webp 800w, ../assets/img/photos/vineyard-bench-lg.webp 1600w, ../assets/img/photos/vineyard-bench-xl.webp 2400w" sizes="(min-width: 960px) 50vw, 100vw"><img src="../assets/img/photos/vineyard-bench-sm.jpg" alt="An older couple sitting together, looking out over green hills" width="1600" height="1060" loading="lazy" decoding="async"></picture></div>
+  <div class="cta-body reveal">
+    <h2>Let&rsquo;s talk about what&rsquo;s next for your family.</h2>
+    <p>Our advisors are here to answer your questions and help you take the next step. Our services are free for families.</p>
     <div class="btn-row">
-      <a class="btn btn-light" href="../contact/">Schedule a Free Consultation</a>
-      <a class="btn btn-outline-light" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>(586) 310-3200</a>
+      <a class="btn btn-primary" href="../contact/">Schedule a Free Consultation <svg class="icon icon-arrow" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#arrow-right"/></svg></a>
+      <a class="btn btn-outline" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>(586) 310-3200</a>
+    </div>
+    <div class="cta-meta">
+      <span><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#clock"/></svg>Mon&ndash;Fri, 9 a.m.&ndash;6 p.m.</span>
+      <span><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#pin"/></svg>Shelby Township, MI</span>
     </div>
   </div>
 </section>
@@ -143,7 +188,7 @@
         </div>
       </div>
       <div>
-        <h2>Contact us</h2>
+        <h2>Contact</h2>
         <ul class="footer-list">
           <li><a href="tel:+15863103200">(586) 310-3200</a></li>
           <li><a href="mailto:consult@careplannersmi.com">Consult@CarePlannersMi.com</a></li>
@@ -176,7 +221,7 @@
   </div>
 </footer>
 <div class="call-bar">
-  <a class="btn btn-secondary" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>Call</a>
+  <a class="btn btn-outline" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>Call</a>
   <a class="btn btn-primary" href="../contact/">Free Consultation</a>
 </div>
 <script src="../assets/js/site.js" defer></script>

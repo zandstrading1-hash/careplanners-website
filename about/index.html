@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 <title>About Us | CarePlanners</title>
 <meta name="description" content="Meet CarePlanners: advisors and placement specialists in Shelby Township, MI, connecting owners, families, and providers with senior living solutions.">
 <link rel="canonical" href="https://www.careplannersmi.com/about/">
@@ -13,31 +14,19 @@
 <meta property="og:url" content="https://www.careplannersmi.com/about/">
 <meta property="og:image" content="https://www.careplannersmi.com/assets/img/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1a2b3b">
+<meta name="theme-color" content="#14222f">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
-<body>
+<body class="has-hero">
 <a class="skip-link" href="#main">Skip to main content</a>
-<div class="topbar">
-  <div class="container">
-    <div class="tb-group">
-      <span class="tb-item"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#clock"/></svg>Mon&ndash;Fri, 9 a.m.&ndash;6 p.m.</span>
-      <span class="tb-item tb-hide-sm"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#pin"/></svg>Shelby Township, MI</span>
-    </div>
-    <div class="tb-group">
-      <a class="tb-item tb-hide-sm" href="mailto:consult@careplannersmi.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#mail"/></svg>Consult@CarePlannersMi.com</a>
-      <a class="tb-item" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>(586) 310-3200</a>
-    </div>
-  </div>
-</div>
 <header class="site-header">
-  <div class="container">
-    <a class="brand" href="../"><img src="../assets/img/logo.png" alt="CarePlanners home" width="300" height="141"></a>
+  <div class="container header-inner">
+    <a class="brand" href="../" aria-label="CarePlanners home"><img class="logo-dark" src="../assets/img/logo.png" alt="CarePlanners" width="300" height="141"><img class="logo-light" src="../assets/img/logo-white.png" alt="" width="300" height="141"></a>
     <button class="nav-toggle" type="button" aria-label="Main menu" aria-expanded="false" aria-controls="site-nav"><svg class="icon icon-open" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#menu"/></svg><svg class="icon icon-close" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#x"/></svg><span class="label">Menu</span></button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
@@ -56,13 +45,16 @@
         <li><a href="../resources/">Resources</a></li>
         <li><a href="../contact/">Contact</a></li>
       </ul>
-      <div class="nav-cta"><a class="btn btn-primary" href="../contact/">Free Consultation</a></div>
+      <div class="nav-cta">
+        <a class="header-phone" href="tel:+15863103200"><strong>(586) 310-3200</strong><span>Mon&ndash;Fri, 9 a.m.&ndash;6 p.m.</span></a>
+        <a class="btn btn-sea" href="../contact/">Free Consultation</a>
+      </div>
     </nav>
   </div>
 </header>
 <main id="main">
 <section class="page-banner">
-  <picture><source type="image/webp" srcset="../assets/img/photos/community-sm.webp 800w, ../assets/img/photos/community-lg.webp 1600w" sizes="100vw"><img src="../assets/img/photos/community-sm.jpg" alt="Older adults sharing a laugh together over coffee" width="1600" height="1067" style="object-position:50% 30%" fetchpriority="high"></picture>
+  <picture><source type="image/webp" srcset="../assets/img/photos/community-sm.webp 800w, ../assets/img/photos/community-lg.webp 1600w, ../assets/img/photos/community-xl.webp 2200w" sizes="100vw"><img src="../assets/img/photos/community-sm.jpg" alt="Older adults sharing a laugh together over coffee" width="1600" height="1067" style="object-position:50% 30%" fetchpriority="high"></picture>
   <div class="container">
     <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li><a href="../">Home</a></li><li aria-current="page">About Us</li></ol></nav>
     <h1>About CarePlanners</h1>
@@ -70,48 +62,69 @@
   </div>
 </section>
 
-<section class="section section-white">
+<section class="section">
   <div class="container split">
-    <div class="split-img wide"><picture><source type="image/webp" srcset="../assets/img/photos/roses-sm.webp 800w, ../assets/img/photos/roses-lg.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw"><img src="../assets/img/photos/roses-sm.jpg" alt="Two older women tending rose bushes in a garden" width="1600" height="1067" loading="lazy" decoding="async"></picture></div>
-    <div>
-      <h2>Your healthcare connection</h2>
+    <div class="collage reveal">
+      <div class="main"><picture><source type="image/webp" srcset="../assets/img/photos/roses-sm.webp 800w, ../assets/img/photos/roses-lg.webp 1600w, ../assets/img/photos/roses-xl.webp 2200w" sizes="(min-width: 960px) 50vw, 100vw"><img src="../assets/img/photos/roses-sm.jpg" alt="Two older women tending rose bushes in a garden" width="1600" height="1067" loading="lazy" decoding="async"></picture></div>
+      <div class="inset"><picture><source type="image/webp" srcset="../assets/img/photos/hero-family-sm.webp 800w, ../assets/img/photos/hero-family-lg.webp 1600w, ../assets/img/photos/hero-family-xl.webp 2400w" sizes="(min-width: 960px) 25vw, 50vw"><img src="../assets/img/photos/hero-family-sm.jpg" alt="An older mother and her adult daughter smiling cheek to cheek" width="1600" height="1061" style="object-position:45% 40%" loading="lazy" decoding="async"></picture></div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <span class="kicker">Who we are</span>
+      <h2>Your healthcare connection.</h2>
       <p>Our expert advisors are committed to understanding your unique story with compassion and attention, providing tailored options that meet your specific care needs.</p>
       <p>CarePlanners is a free referral source to families. We guide you through finding senior living, from the first consultation, to touring communities together, to choosing the right home. We also support owners building in the senior industry.</p>
       <p>Our focus is simple: guiding our customers and communities to their best version of well-being.</p>
-      <ul class="check-list">
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg><span>Our services are free for families.</span></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg><span>Our office is in Shelby Township, Michigan.</span></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg><span>Open Monday through Friday, 9 a.m. to 6 p.m.</span></li>
-      </ul>
+      <ul class="check-list"><li><span class="tick"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg></span><span>Our services are free for families.</span></li><li><span class="tick"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg></span><span>Our office is in Shelby Township, Michigan.</span></li><li><span class="tick"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#check"/></svg></span><span>Open Monday through Friday, 9 a.m. to 6 p.m.</span></li></ul>
     </div>
   </div>
 </section>
 
 <section class="section section-sand" id="team">
   <div class="container">
-    <div class="section-head"><h2>Our team</h2><p>The people behind CarePlanners.</p></div>
+    <div class="section-head reveal"><span class="kicker">Our team</span><h2>The people behind CarePlanners.</h2></div>
     <div class="team">
-      <div class="member"><h3>Lijo Antony</h3><p>Founder</p></div>
-      <div class="member"><h3>Melissa</h3><p>Company Administrator &amp; Placement Specialist</p></div>
-      <div class="member"><h3>Kerry Henderson</h3><p>Director of Operations &amp; Placement Specialist</p></div>
-      <div class="member"><h3>Meghan Pavliscak</h3><p>Director of Business Development</p></div>
-      <div class="member"><h3>Jennifer Vasquez</h3><p>Placement Specialist</p></div>
-      <div class="member"><h3>Jamie Smith</h3><p>Community Liaison</p></div>
-      <div class="member"><h3>Christine</h3><p>Administrative Coordinator</p></div>
-      <div class="member"><h3>Madison Braunz</h3><p>Videographer, Photographer &amp; Content Creator</p></div>
+      <div class="member reveal"><h3>Lijo Antony</h3><p>Founder</p></div>
+      <div class="member reveal"><h3>Melissa</h3><p>Company Administrator &amp; Placement Specialist</p></div>
+      <div class="member reveal"><h3>Kerry Henderson</h3><p>Director of Operations &amp; Placement Specialist</p></div>
+      <div class="member reveal"><h3>Meghan Pavliscak</h3><p>Director of Business Development</p></div>
+      <div class="member reveal"><h3>Jennifer Vasquez</h3><p>Placement Specialist</p></div>
+      <div class="member reveal"><h3>Jamie Smith</h3><p>Community Liaison</p></div>
+      <div class="member reveal"><h3>Christine</h3><p>Administrative Coordinator</p></div>
+      <div class="member reveal"><h3>Madison Braunz</h3><p>Videographer, Photographer &amp; Content Creator</p></div>
     </div>
   </div>
 </section>
 
-<section class="cta-band">
+<section class="quotes" data-slider aria-roledescription="carousel" aria-label="Client testimonials">
+  <picture><source type="image/webp" srcset="../assets/img/photos/sunset-balcony-sm.webp 800w, ../assets/img/photos/sunset-balcony-lg.webp 1600w, ../assets/img/photos/sunset-balcony-xl.webp 2400w" sizes="100vw"><img src="../assets/img/photos/sunset-balcony-sm.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async"></picture>
   <div class="container">
-    <div>
-      <h2>Let&rsquo;s talk about what&rsquo;s next for your family.</h2>
-      <p>Call us at (586) 310-3200, Monday through Friday, 9 a.m. to 6 p.m., or request a free consultation online.</p>
+    <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+    <div class="slides" aria-live="polite">
+        <blockquote class="slide" id="slide-0"><p>&ldquo;CarePlanners was absolutely wonderful to work with. They helped guide us through the process of finding the right facility. I don&rsquo;t know if we could have done as good of a job without them.&rdquo;</p><footer>Steven B.<span>Family client &middot; <a href="https://fb.watch/uY4x2C59id/" target="_blank" rel="noopener">Watch his story</a></span></footer></blockquote>
+        <blockquote class="slide" id="slide-1"><p>&ldquo;Andrea Charlton was a god send. She was so informative and helped me every step of the way to get my dad into an assisted-living. She checked in on me when she didn&rsquo;t hear from me and made sure the process was smooth. I don&rsquo;t know what I would have done without her. Thank you, Andrea!&rdquo;</p><footer>Jessica Y.<span>Family client</span></footer></blockquote>
+        <blockquote class="slide" id="slide-2"><p>&ldquo;CarePlanners helped me open my first group home. The process was smooth, and they were very knowledgeable.&rdquo;</p><footer>Simone A.<span>Group home owner</span></footer></blockquote>
     </div>
+    <div class="slider-controls">
+      <button class="arrow" type="button" data-prev aria-label="Previous testimonial"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#chevron-left"/></svg></button>
+      <div class="dots"><button type="button" data-go="0" aria-label="Show testimonial 1"></button><button type="button" data-go="1" aria-label="Show testimonial 2"></button><button type="button" data-go="2" aria-label="Show testimonial 3"></button></div>
+      <button class="arrow" type="button" data-next aria-label="Next testimonial"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#chevron-right"/></svg></button>
+    </div>
+    <a class="more-link" href="../reviews/">Read all reviews</a>
+  </div>
+</section>
+
+<section class="cta-split">
+  <div class="cta-img"><picture><source type="image/webp" srcset="../assets/img/photos/vineyard-bench-sm.webp 800w, ../assets/img/photos/vineyard-bench-lg.webp 1600w, ../assets/img/photos/vineyard-bench-xl.webp 2400w" sizes="(min-width: 960px) 50vw, 100vw"><img src="../assets/img/photos/vineyard-bench-sm.jpg" alt="An older couple sitting together, looking out over green hills" width="1600" height="1060" loading="lazy" decoding="async"></picture></div>
+  <div class="cta-body reveal">
+    <h2>Let&rsquo;s talk about what&rsquo;s next for your family.</h2>
+    <p>Our advisors are here to answer your questions and help you take the next step. Our services are free for families.</p>
     <div class="btn-row">
-      <a class="btn btn-light" href="../contact/">Schedule a Free Consultation</a>
-      <a class="btn btn-outline-light" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>(586) 310-3200</a>
+      <a class="btn btn-primary" href="../contact/">Schedule a Free Consultation <svg class="icon icon-arrow" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#arrow-right"/></svg></a>
+      <a class="btn btn-outline" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>(586) 310-3200</a>
+    </div>
+    <div class="cta-meta">
+      <span><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#clock"/></svg>Mon&ndash;Fri, 9 a.m.&ndash;6 p.m.</span>
+      <span><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#pin"/></svg>Shelby Township, MI</span>
     </div>
   </div>
 </section>
@@ -130,7 +143,7 @@
         </div>
       </div>
       <div>
-        <h2>Contact us</h2>
+        <h2>Contact</h2>
         <ul class="footer-list">
           <li><a href="tel:+15863103200">(586) 310-3200</a></li>
           <li><a href="mailto:consult@careplannersmi.com">Consult@CarePlannersMi.com</a></li>
@@ -163,7 +176,7 @@
   </div>
 </footer>
 <div class="call-bar">
-  <a class="btn btn-secondary" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>Call</a>
+  <a class="btn btn-outline" href="tel:+15863103200"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#phone"/></svg>Call</a>
   <a class="btn btn-primary" href="../contact/">Free Consultation</a>
 </div>
 <script src="../assets/js/site.js" defer></script>

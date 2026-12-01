@@ -5,7 +5,7 @@
   var CONTACT_PHONE = "(586) 310-3200";
   var CONTACT_HOURS = "Monday through Friday, 9 a.m. to 6 p.m.";
   var CONTACT_TEL = "tel:+15863103200";
-  var DESKTOP = window.matchMedia("(min-width: 1080px)");
+  var DESKTOP = window.matchMedia("(min-width: 1100px)");
 
   // ---------- Mobile menu ----------
   var body = document.body;
@@ -23,7 +23,19 @@
     toggle.setAttribute("aria-expanded", String(open));
     var label = toggle.querySelector(".label");
     if (label) label.textContent = open ? "Close" : "Menu";
+    updateHeader();
   }
+
+  // ---------- Header: transparent over the photo, solid once scrolled ----------
+  var callBar = document.querySelector(".call-bar");
+  var hasHero = body.classList.contains("has-hero");
+  function updateHeader() {
+    var y = window.scrollY || window.pageYOffset;
+    if (header) header.classList.toggle("is-solid", y > 40 || body.classList.contains("nav-open"));
+    if (callBar) callBar.classList.toggle("is-visible", !hasHero || y > 420);
+  }
+  window.addEventListener("scroll", updateHeader, { passive: true });
+  updateHeader();
 
   function closeSubs(except) {
     subToggles.forEach(function (btn) {
@@ -76,6 +88,76 @@
   // ---------- Footer year ----------
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = String(new Date().getFullYear());
+  });
+
+  // ---------- Reveal sections as they scroll into view ----------
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  // ---------- Senior living options (tabs) ----------
+  document.querySelectorAll("[data-tabs]").forEach(function (box) {
+    var tabs = Array.prototype.slice.call(box.querySelectorAll('[role="tab"]'));
+    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
+    function select(i, focus) {
+      tabs.forEach(function (t, j) {
+        var on = i === j;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        panels[j].hidden = !on;
+        if (on) {
+          panels[j].classList.remove("is-entering");
+          void panels[j].offsetWidth;
+          panels[j].classList.add("is-entering");
+        }
+      });
+      if (focus) tabs[i].focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { select(i, false); });
+      t.addEventListener("keydown", function (e) {
+        var n = tabs.length, next = null;
+        if (e.key === "ArrowRight") next = (i + 1) % n;
+        else if (e.key === "ArrowLeft") next = (i - 1 + n) % n;
+        else if (e.key === "Home") next = 0;
+        else if (e.key === "End") next = n - 1;
+        if (next !== null) { e.preventDefault(); select(next, true); }
+      });
+    });
+    box.classList.add("tabs-ready");
+    select(0, false);
+  });
+
+  // ---------- Testimonial slider ----------
+  document.querySelectorAll("[data-slider]").forEach(function (slider) {
+    var slides = Array.prototype.slice.call(slider.querySelectorAll(".slide"));
+    var dots = Array.prototype.slice.call(slider.querySelectorAll("[data-go]"));
+    var current = 0;
+    function show(i) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach(function (s, j) {
+        var on = j === current;
+        s.setAttribute("aria-hidden", String(!on));
+        s.querySelectorAll("a").forEach(function (a) { a.tabIndex = on ? 0 : -1; });
+      });
+      dots.forEach(function (d, j) { d.setAttribute("aria-current", String(j === current)); });
+    }
+    slider.querySelector("[data-prev]").addEventListener("click", function () { show(current - 1); });
+    slider.querySelector("[data-next]").addEventListener("click", function () { show(current + 1); });
+    dots.forEach(function (d) { d.addEventListener("click", function () { show(Number(d.getAttribute("data-go"))); }); });
+    slider.classList.add("slides-ready");
+    show(0);
   });
 
   // ---------- Consultation form ----------

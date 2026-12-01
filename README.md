@@ -54,24 +54,32 @@ If a submission fails, the visitor sees an error message with the phone number a
 
 Each page is a standalone `index.html`. The header and footer are repeated on every page, so to change the phone number, email, address, or office hours (Monday to Friday, 9 a.m. to 6 p.m., closed weekends), use find-and-replace across all `.html` files and `assets/js/site.js`. The JSON-LD business info in the `<head>` of `/index.html` and `/contact/index.html` also contains them.
 
-Styles are in `assets/css/site.css`. Brand colors come from the logo: navy `#365671` and seafoam `#98d3d1`. Fonts are Source Serif 4 (headings) and Source Sans 3 (text) from Google Fonts.
+Styles are in `assets/css/site.css`. Brand colors come from the logo: navy `#365671` and seafoam `#98d3d1`. Fonts are DM Serif Display (headings) and Source Sans 3 (text) from Google Fonts.
+
+Interactive pieces live in `assets/js/site.js`: the header that turns solid on scroll, the mobile menu, the senior living options tabs, the testimonial slider, fade-in on scroll (turned off for visitors who prefer reduced motion), and the contact form. Everything still reads correctly with JavaScript off.
 
 ## Images
 
-The logo comes from the old CarePlanners site. All photos in `assets/img/photos/` are free stock photos from Unsplash, used under the Unsplash License (free for commercial use, no attribution required). They are placeholders until CarePlanners supplies its own photos. Each photo has `-lg.webp`, `-sm.webp`, and `-sm.jpg` versions; to swap one, replace all three files with the same names.
+The logo comes from the old CarePlanners site. All photos in `assets/img/photos/` are free stock photos from Unsplash, used under the Unsplash License (free for commercial use, no attribution required). They are placeholders until CarePlanners supplies its own photos. Each photo has `-sm.webp`, `-lg.webp`, and `-sm.jpg` versions, and full-width photos also have `-xl.webp`; to swap one, replace every size with the same names.
 
 | File | Unsplash photo ID | Used on |
 | --- | --- | --- |
-| `hero` | photo-1575267685965-20e1354939e7 | Home hero |
-| `residence` | photo-1612087509947-550775160771 | Home card, Senior Housing banner |
-| `advisor-meeting` | photo-1551836022-4c4c79ecde51 | Home card, Business Consulting banner |
-| `team-meeting` | photo-1622675363311-3e1904dc1885 | Home card, Community Resource |
-| `consultation` | photo-1631217875019-8cb2649c3478 | Home "What to expect" |
-| `camera` | photo-1594394489098-74ac04c0fc2e | Home Peek Series, Peek Series banner |
-| `garden-walk` | photo-1559234938-b60fff04894d | Senior Housing |
-| `community` | photo-1764173039543-f9f197744e1b | About banner |
-| `roses` | photo-1761839257513-a921710a4291 | About |
+| `hero-woman` | photo-1781002219185-a4439c7a2a20 | Home hero |
+| `hero-family` | photo-1741651366517-cf81c7de3868 | Home and About collages |
+| `residence` | photo-1612087509947-550775160771 | Home tile, Senior Housing banner |
+| `advisor-meeting` | photo-1551836022-4c4c79ecde51 | Home tile, Business Consulting banner |
+| `team-meeting` | photo-1622675363311-3e1904dc1885 | Home tile, Community Resource, Resources |
+| `independent` | photo-1575467678930-c7acd65d6470 | Options: Independent Living |
+| `assisted` | photo-1773227055624-07b515ba87c5 | Options: Assisted Living |
+| `hands` | photo-1775049728396-d641f91f6c62 | Options: Memory Care |
+| `porch` | photo-1625602812206-5ec545ca1231 | Options: Adult Foster Care, Resources banner |
+| `sunset-balcony` | photo-1630974899165-3b9ce7ac5927 | Testimonial slider, Reviews video tile |
+| `camera` | photo-1594394489098-74ac04c0fc2e | Peek Series showcase and banner |
+| `vineyard-bench` | photo-1554331292-735256644d5f | Closing "Let's talk" band |
+| `consultation` | photo-1631217875019-8cb2649c3478 | Senior Housing collage |
+| `garden-walk` | photo-1559234938-b60fff04894d | Senior Housing collage |
+| `community` | photo-1764173039543-f9f197744e1b | About banner, Business Consulting band |
+| `roses` | photo-1761839257513-a921710a4291 | Home and About collages |
 | `hug-denim` | photo-1646663133945-db03f563076a | Reviews banner |
 | `couple-sofa` | photo-1758691031787-90867cb6fb2c | FAQ banner |
-| `porch` | photo-1625602812206-5ec545ca1231 | Resources banner |
 | `phone` | photo-1758876022836-70b89d3e6944 | Contact banner |
