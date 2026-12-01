@@ -1,0 +1,11 @@
+# Local preview config
+.claude/
+
+# Internal working notes (kept out of this public repo)
+TASKS.md
+CONTENT-NEEDED.md
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

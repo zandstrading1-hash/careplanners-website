@@ -1,0 +1,14 @@
+# Old Squarespace URLs -> new pages (Netlify and Cloudflare Pages read this file)
+/our-services                  /senior-housing/                 301
+/what-to-expect                /senior-housing/#what-to-expect  301
+/seniorhousing-services        /senior-housing/                 301
+/services/business-consulting  /business-consulting/            301
+/about-us                      /about/                          301
+/videos                        /peek-series/#videos             301
+/peak-series                   /peek-series/                    301
+/peak-series-3                 /peek-series/                    301
+/pricing                       /peek-series/#pricing            301
+/resources-1                   /resources/                      301
+/current-partner-operations    /resources/                      301
+/contact-us                    /contact/                        301
+/cart                          /                                301
