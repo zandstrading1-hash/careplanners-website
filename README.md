@@ -54,13 +54,13 @@ If a submission fails, the visitor sees an error message with the phone number a
 
 Each page is a standalone `index.html`. The header and footer are repeated on every page, so to change the phone number, email, address, or office hours (Monday to Friday, 9 a.m. to 6 p.m., closed weekends), use find-and-replace across all `.html` files and `assets/js/site.js`. The JSON-LD business info in the `<head>` of `/index.html` and `/contact/index.html` also contains them.
 
-Styles are in `assets/css/site.css`. Brand colors come from the logo: navy `#365671` and seafoam `#98d3d1`. Fonts are DM Serif Display (headings) and Source Sans 3 (text) from Google Fonts.
+Styles are in `assets/css/site.css`. The palette uses ivory `#fbf8f1`, warm charcoal `#292723` and gold `#ecc670`. Fonts are DM Serif Display (headings) and Source Sans 3 (text) from Google Fonts.
 
 Interactive pieces live in `assets/js/site.js`: the header that turns solid on scroll, the mobile menu, the senior living options tabs, the testimonial slider, fade-in on scroll (turned off for visitors who prefer reduced motion), and the contact form. Everything still reads correctly with JavaScript off.
 
 ## Images
 
-The logo comes from the old CarePlanners site. All photos in `assets/img/photos/` are free stock photos from Unsplash, used under the Unsplash License (free for commercial use, no attribution required). They are placeholders until CarePlanners supplies its own photos. Each photo has `-sm.webp`, `-lg.webp`, and `-sm.jpg` versions, and full-width photos also have `-xl.webp`; to swap one, replace every size with the same names.
+The owner supplied the black and gold logo in `assets/img/careplanners.png`. All photos in `assets/img/photos/` are free stock photos from Unsplash, used under the Unsplash License (free for commercial use, no attribution required). They are placeholders until CarePlanners supplies its own photos. Each photo has `-sm.webp`, `-lg.webp`, and `-sm.jpg` versions, and full-width photos also have `-xl.webp`; to swap one, replace every size with the same names.
 
 | File | Unsplash photo ID | Used on |
 | --- | --- | --- |
