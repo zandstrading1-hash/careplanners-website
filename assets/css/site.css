@@ -24,10 +24,10 @@
 
   --radius: 14px;
   --container: 1240px;
-  --header-h: 76px;
+  --header-h: 86px;
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
-@media (min-width: 1100px) { :root { --header-h: 92px; } }
+@media (min-width: 1100px) { :root { --header-h: 104px; } }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); -webkit-text-size-adjust: 100%; }
@@ -82,12 +82,26 @@ p { margin: 0 0 1.1em; }
 /* ---------- Header (transparent over photos, solid on scroll) ---------- */
 .site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; height: var(--header-h); background: var(--white); box-shadow: 0 1px 0 var(--line); transition: background-color .3s ease, box-shadow .3s ease; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 100%; }
-.brand { display: block; flex: none; align-self: flex-start; }
-.brand img { width: 114px; height: auto; border-radius: 0 0 10px 10px; transition: width .3s var(--ease); }
-.has-hero .site-header:not(.is-solid) .brand img { width: 138px; box-shadow: 0 7px 22px rgba(var(--night-rgb),.14); }
+/* Key out the original artwork's black field. Use bronze on ivory and gold on photos. */
+.brand { display: block; flex: none; width: 148px; }
+.brand img, .footer-brand img { display: block; width: 100%; height: auto; }
+.brand img { filter: url(#cp-bronze); }
+.has-hero .site-header:not(.is-solid) .brand { width: 176px; }
+.has-hero .site-header:not(.is-solid) .brand img, .footer-brand img {
+  filter: url(#cp-gold) drop-shadow(0 2px 4px rgba(24,18,7,.55));
+}
+.has-hero .site-header:not(.is-solid) .brand { align-self: flex-start; }
 @media (min-width: 1100px) {
-  .brand img { width: 138px; }
-  .has-hero .site-header:not(.is-solid) .brand img { width: 174px; }
+  .brand { width: 174px; }
+  .has-hero .site-header:not(.is-solid) .brand { width: 224px; }
+  .home .site-header:not(.is-solid) .brand img { filter: url(#cp-bronze); }
+}
+@media (max-width: 1099.98px) {
+  .has-hero .site-header:not(.is-solid)::before { content: ""; position: absolute; inset: 0 0 -75px; pointer-events: none; z-index: -1;
+    background: radial-gradient(ellipse 255px 145px at 75px 10px,rgba(33,25,15,.66),transparent); }
+}
+@media (max-width: 359px) {
+  .has-hero .site-header:not(.is-solid) .brand { width: 156px; }
 }
 
 .nav-toggle { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--white); color: var(--night); border: 2px solid var(--umber); border-radius: 999px; padding: 0.5rem 1rem; font: 700 1rem var(--sans); cursor: pointer; min-height: 46px; transition: background-color .3s, color .3s, border-color .3s; }
@@ -185,7 +199,7 @@ body:not(.has-hero) main { padding-top: var(--header-h); }
   .hero .btn { padding-inline: clamp(.85rem, 6vw - 3.25rem, 1.55rem); }
   .hero-bg picture { -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.17) 18%, #000 43%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.23) 18%, #000 43%); }
   .hero-bg img { object-position: 40% 30%; }
-  .hero-inner { padding: calc(var(--header-h) + 4rem) 0 10rem; }
+  .hero-inner { padding: calc(var(--header-h) + 3.6rem) 0 10rem; }
   .hero-bg::after { background: linear-gradient(0deg, rgba(251,248,241,.55), transparent 26%); }
 }
 @keyframes slowzoom { from { transform: scale(1.12); } to { transform: scale(1); } }
@@ -485,7 +499,7 @@ body:not(.has-hero) main { padding-top: var(--header-h); }
 .footer-grid { display: grid; gap: 2.5rem; }
 @media (min-width: 720px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1080px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
-.footer-brand img { width: 201px; height: auto; border-radius: 10px; margin-bottom: 1.1rem; }
+.footer-brand img { width: 220px; margin: -1.1rem 0 .3rem -10px; }
 .footer-brand p { max-width: 30ch; }
 .site-footer h2 { font-family: var(--sans); font-size: 0.9rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin: 0 0 1rem; }
 .footer-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
