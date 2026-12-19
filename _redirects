@@ -1,14 +1,22 @@
-# Old Squarespace URLs -> new pages (Netlify and Cloudflare Pages read this file)
-/our-services                  /senior-housing/                 301
-/what-to-expect                /senior-housing/#what-to-expect  301
-/seniorhousing-services        /senior-housing/                 301
-/services/business-consulting  /business-consulting/            301
-/about-us                      /about/                          301
-/videos                        /peek-series/#videos             301
-/peak-series                   /peek-series/                    301
-/peak-series-3                 /peek-series/                    301
-/pricing                       /peek-series/#pricing            301
-/resources-1                   /resources/                      301
-/current-partner-operations    /resources/                      301
-/contact-us                    /contact/                        301
-/cart                          /                                301
+# Old URLs -> new pages (Netlify and Cloudflare Pages read this file)
+# Old Squarespace site
+/our-services                  /services/                      301
+/what-to-expect                /services/#senior-housing       301
+/seniorhousing-services        /services/#senior-housing       301
+/services/business-consulting  /services/#business-consulting  301
+/about-us                      /about/                         301
+/videos                        /services/#peek-series          301
+/peak-series                   /services/#peek-series          301
+/peak-series-3                 /services/#peek-series          301
+/pricing                       /services/#peek-series          301
+/resources-1                   /                               301
+/current-partner-operations    /                               301
+/contact-us                    /contact/                       301
+/cart                          /                               301
+# Pages from the earlier, longer version of this site
+/senior-housing                /services/#senior-housing       301
+/business-consulting           /services/#business-consulting  301
+/peek-series                   /services/#peek-series          301
+/reviews                       /                               301
+/faq                           /services/#questions            301
+/resources                     /                               301
